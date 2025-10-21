@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+    *{
+        font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+    }
+    .main{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap
+        ;
+        margin: 40px 0px;
+        padding: 20px 0px;
+
+    }
+    .card1{
+        border: 1px solid black;
+        width: 300px;
+        height: 400px;
+        padding: 20px;
+        margin: 0 20px;
+        margin: 10px 0px;
+        border-radius: 10px;
+        text-align: center;
+        transition: 0.8s ease-in-out;
+    }
+    .card1+button+i:hover{
+        background-color: rgb(125, 12, 76);
+        color: white;
+        border: none;
+        outline: none;
+    }
+    .details{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .details .icon i{
+        font-size:60px;
+        color: black;
+        margin: 10px 0px;
+    }
+    .details .para p{
+        font-size: 14px;
+        margin: 20px 0px;
+        width: 300px;
+    }
+    .details .btn button{
+        background-color: rgb(8, 8, 71);
+        color: white;
+        padding: 10px 60px;
+        border: none;
+        outline: none;
+        border-radius: 50px;
+        cursor: pointer;
+    }
+    
+</style>
+
+<body>
+    <div class="main">
+        <div class="card1">
+            <div class="details">
+                <div class="icon">
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+                <div class="heading"><h1>Youtube</h1></div>
+                <div class="para">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum dolor, expedita libero magni quisquam ea cumque mollitia neque esse voluptatum modi id reprehenderit minus consequuntur iure veritatis! Ab, ipsa autem!</p>
+                </div>
+                <div class="btn">
+                    <button>Read more</button>
+                </div>
+            </div>
+        </div>
+        <div class="card1">
+            <div class="details">
+                <div class="icon">
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div class="heading"><h1>Twitter</h1></div>
+                <div class="para">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum dolor, expedita libero magni quisquam ea cumque mollitia neque esse voluptatum modi id reprehenderit minus consequuntur iure veritatis! Ab, ipsa autem!</p>
+                </div>
+                <div class="btn">
+                    <button>Read more</button>
+                </div>
+        </div>
+        </div>
+
+    <div class="card1">
+        <div class="details">
+            <div class="icon">
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="heading"><h1>Instagram</h1></div>
+            <div class="para">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum dolor, expedita libero magni quisquam ea cumque mollitia neque esse voluptatum modi id reprehenderit minus consequuntur iure veritatis! Ab, ipsa autem!</p>
+            </div>
+            <div class="btn">
+                <button>Read more</button>
+            </div>
+    </div>
+    </div>
+  
+</div>
+
+</body>
+</html>
